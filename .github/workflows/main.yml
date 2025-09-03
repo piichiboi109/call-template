@@ -1,0 +1,12 @@
+name: Main CI Workflows
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  run-build:
+    name: Call Reusable Workflow
+    uses: piichiboi109/node-template/.github/workflows/node-build-template.yml@main
+    with:
+      node-version: '20'
